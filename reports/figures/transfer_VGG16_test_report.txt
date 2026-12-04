@@ -1,0 +1,10 @@
+VGG16 (transfer learning) - test set (645 wavs never seen)
+
+              precision    recall  f1-score   support
+
+      normal       0.96      0.93      0.94       513
+    abnormal       0.76      0.84      0.80       132
+
+    accuracy                           0.91       645
+   macro avg       0.86      0.89      0.87       645
+weighted avg       0.92      0.91      0.91       645

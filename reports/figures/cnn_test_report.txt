@@ -1,0 +1,10 @@
+CNN - test set (645 wavs never seen)
+
+              precision    recall  f1-score   support
+
+      normal       0.95      0.87      0.91       513
+    abnormal       0.62      0.84      0.71       132
+
+    accuracy                           0.86       645
+   macro avg       0.79      0.85      0.81       645
+weighted avg       0.89      0.86      0.87       645

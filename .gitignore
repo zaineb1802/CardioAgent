@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Notebooks, tests, coverage
+.ipynb_checkpoints/
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Datasets (downloaded / built locally, see the README)
+dataset/
+ourdataset/
+ourdataset_correct/
+pascal_dataset/
+physionet_dataset/
+*.data
+*.wav
+
+# RAG documents: only the PDFs already in git are redistributable (see data/rag_docs/SOURCES.md)
+data/rag_docs/*.pdf
+
+# MLflow local runs (the real runs live in the mlflow-server volume)
+mlruns/
+
+# Large model files
+*.gguf
+llm_finetuning/outputs/
+llm_server/models/
+audio_engine/resnet50.onnx
+
+# Secrets and local settings
+.env
+.claude/
+.vscode/
+.idea/
+explain.txt
+docs/
+tmp/
+
+# OS files
+.DS_Store
+Thumbs.db

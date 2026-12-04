@@ -1,0 +1,22 @@
+﻿# The libraries of the test suite (pytest + the code of the 4 Python modules). Light: no TensorFlow, no Torch.
+#   pip install -r requirements-test.txt
+#   pytest --cov=audio_engine --cov=api --cov=agents --cov=rag_engine --cov-report=term-missing
+pytest==9.2.0
+pytest-cov==7.1.0
+httpx==0.28.1
+# audio_engine
+numpy==2.2.6
+librosa==0.11.0
+soundfile==0.14.0
+soxr==1.1.0
+onnxruntime==1.23.2
+fastapi==0.141.1
+python-multipart==0.0.32
+# api
+requests==2.34.2
+# agents + rag_engine
+pydantic==2.13.5
+langgraph==1.2.24
+pypdf==7.2.0
+fastembed==0.9.1
+qdrant-client==1.20.0

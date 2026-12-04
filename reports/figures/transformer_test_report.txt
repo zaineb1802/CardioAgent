@@ -1,0 +1,10 @@
+Transformer-CNN - test set (645 wavs never seen)
+
+              precision    recall  f1-score   support
+
+      normal       0.95      0.92      0.94       513
+    abnormal       0.73      0.82      0.77       132
+
+    accuracy                           0.90       645
+   macro avg       0.84      0.87      0.85       645
+weighted avg       0.91      0.90      0.90       645
